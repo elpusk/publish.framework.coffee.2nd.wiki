@@ -38,8 +38,8 @@ msec_timeout_ws_client_wait_for_idle_in_wss = -1 ; infinite timeout
   - description : 추가 정보.
   - 초기화 파일의 형식 생성 날짜 MMDDYYYY
 - log section
-  - logenable : 1 이면, 로그 파일을 생성(기본값), 0 이면, 로그 파일 없음.
-  - log_days : 프로그램이 시작 될 때, 이 값 이전 날짜의 로그 파일은 자동 삭제.
+  - enable : 1 이면, 로그 파일을 생성(기본값), 0 이면, 로그 파일 없음.
+  - days : 프로그램이 시작 될 때, 이 값 이전 날짜의 로그 파일은 자동 삭제.
 - control section
   - io : Windows 에서만 의미가 있고, [[tg_lpu237_dll.dll]] 가 장비와 통신하는 방식을 결정.
     + 0 : [[elpusk-hid-d.exe]] 가 실행 중이면, [[elpusk-hid-d.exe]] 를 이용하여 장비와 통신, 아니면, Windows API 를 이용해서 장비와 직접 통신.
