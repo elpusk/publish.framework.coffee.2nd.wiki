@@ -6,6 +6,9 @@ Welcome to the publish.framework.coffee.2nd wiki!
 
 coffee manager 는 windows x86, x64, debian12 x64, ubuntu 24.04 LTS 용으로만 만들어 질 것입니다.
 
+<img width="705" height="364" alt="image" src="https://github.com/user-attachments/assets/8707add3-fc98-4a11-b1ad-2daafc4eb04c" />
+
+
 # 배포 버전에서 설치되는 파일은
 * 실행 파일 - [[elpusk-hid-d.exe]], [[coffee_service.exe]]
 * 라이브러이 파일 - [[tg_lpu237_dll.dll]], [[tg_lpu237_ibutton.dll]]
