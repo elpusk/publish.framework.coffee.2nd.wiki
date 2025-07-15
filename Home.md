@@ -4,7 +4,7 @@ Welcome to the publish.framework.coffee.2nd wiki!
 
 이 프로젝트는 security websocket protocol 를 이용하여 사용자 정의 USB HID 장비와 통신하는 플랫폼 구현이 목적입니다.
 
-coffee manager 는 windows x86, x64, debian12 x64 용으로만 만들어 질 것입니다.
+coffee manager 는 windows x86, x64, debian12 x64, ubuntu 24.04 LTS 용으로만 만들어 질 것입니다.
 
 # 배포 버전에서 설치되는 파일은
 * 실행 파일 - [[elpusk-hid-d.exe]], [[coffee_service.exe]]
