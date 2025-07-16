@@ -56,7 +56,7 @@ coffee manager 는 windows x86, x64, debian12 x64, ubuntu 24.04 LTS 용으로만
   * [[tg_rom.dll]] : rom 파일을 편하게 사용 할 수 있는 함수를 지원하는 [dll](https://ko.wikipedia.org/wiki/동적_링크_라이브러리).
   * [[tg_lpu237_ibutton.dll]] : 기존 [[tg_lpu237_ibutton.dll]] 을 coffee manager 기반에서 사용 할 수 있도록 수정한 lpu237 장비를 위한 라이브러리. 
 
-## Debian12
+## Debian12 : coffee-manager-2nd_2.0_amd64.deb
 * /usr/share/elpusk/programdata/00000006/coffee_manager/elpusk-hid-d
   * [[elpusk-hid-d.json]] : [[elpusk-hid-d]] 초기화 파일.
 * /usr/share/elpusk/programdata/00000006/coffee_manager/data/server/
@@ -87,6 +87,7 @@ coffee manager 는 windows x86, x64, debian12 x64, ubuntu 24.04 LTS 용으로만
 
 # 문제점
 * [firefox](https://ko.wikipedia.org/wiki/모질라_파이어폭스) 에서 사용 하려면, [firefox](https://ko.wikipedia.org/wiki/모질라_파이어폭스) 설정을 변경해야 함.
+* 제거 시, `sudo dpkg -P coffee-manager-2nd` 하면, 제거 실패 할 때 있음. htop 으로 보면, elpusk-hid-d 가 계속 살아 있음.  다시 시도 하면, 제거 됨.  
 
 # 현재 기능
 * lpu237 장비만 인식.
