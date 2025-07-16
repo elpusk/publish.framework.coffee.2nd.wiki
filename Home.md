@@ -16,7 +16,7 @@ coffee manager 는 windows x86, x64, debian12 x64, ubuntu 24.04 LTS 용으로만
 * 인증서 관련 파일 - [[coffee_server.crt]], [[coffee_server.key]]
 
 # 인스톨되면 폴더 구조는 아래와 같습니다.
-## Windows11
+## Windows11 : coffee-manager-2nd_2.0_amd64.msi, coffee-manager-2nd_2.0_x86.msi
 * %ProgramData%/elpusk/00000006/coffee_manager/elpusk-hid-d
   * [[elpusk-hid-d.json]] : [[elpusk-hid-d.exe]] 초기화 파일.
 * %ProgramData%/elpusk/00000006/coffee_manager/data/server/
@@ -57,6 +57,8 @@ coffee manager 는 windows x86, x64, debian12 x64, ubuntu 24.04 LTS 용으로만
   * [[tg_lpu237_ibutton.dll]] : 기존 [[tg_lpu237_ibutton.dll]] 을 coffee manager 기반에서 사용 할 수 있도록 수정한 lpu237 장비를 위한 라이브러리. 
 
 ## Debian12 : coffee-manager-2nd_2.0_amd64.deb
+* installation : `dpkg -i coffee-manager-2nd_2.0_amd64.deb`
+* uninstallation : `sudo dpkg -P coffee-manager-2nd`
 * /usr/share/elpusk/programdata/00000006/coffee_manager/elpusk-hid-d
   * [[elpusk-hid-d.json]] : [[elpusk-hid-d]] 초기화 파일.
 * /usr/share/elpusk/programdata/00000006/coffee_manager/data/server/
