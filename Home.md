@@ -73,11 +73,15 @@ coffee manager will only be built for Windows x86, x64, Debian 12 x64, and Ubunt
 * /usr/share/elpusk/programdata/00000006/coffee_manager/tg_lpu237_dll/
   * [[tg_lpu237_dll.ini]] tg_lpu237_dll.so 초기화 파일.
 * /var/log/elpusk/00000006/coffee_manager/tg_lpu237_dll/
-  * [[tg_lpu237_dll.so]] 로그 파일 저장.
+  * [[tg_lpu237_dll.so]] 로그 파일 저장.(executed by root)
+* ~/.elpusk/log/00000006/coffee_manager/tg_lpu237_dll/
+  * [[tg_lpu237_dll.so]] 로그 파일 저장.(executed by another)
 * /usr/share/elpusk/programdata/00000006/coffee_manager/tg_lpu237_ibutton/
   * [[tg_lpu237_ibutton.ini]] tg_lpu237_ibutton.so 초기화 파일.
 * /var/log/elpusk/00000006/coffee_manager/tg_lpu237_ibutton/
-  * [[tg_lpu237_ibutton.so]] 로그 파일 저장.
+  * [[tg_lpu237_ibutton.so]] 로그 파일 저장.(executed by root)
+* ~/.elpusk/log/00000006/coffee_manager/tg_lpu237_ibutton/
+  * [[tg_lpu237_ibutton.so]] 로그 파일 저장.(executed by another)
 * /usr/share/elpusk/program/00000006/coffee_manager/bin/
   * [[elpusk-hid-d]] : 서버 및 장비 관리자 파일.
 * /usr/share/elpusk/program/00000006/coffee_manager/so/ : SO file 만
