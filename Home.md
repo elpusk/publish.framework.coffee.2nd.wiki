@@ -43,18 +43,16 @@ coffee manager will only be built for Windows x86, x64, Debian 12 x64, and Ubunt
 * %ProgramFiles%\\elpusk\\00000006\\coffee_manager\\bin\\
   * [[elpusk-hid-d.exe]] : Server and device manager file.
   * [[coffee_service.exe]] : Service program that manages the execution status of [[elpusk-hid-d.exe]].
-* %ProgramFiles%\\elpusk\\00000006\\coffee_manager\\dll\\x86 : 32 bits [dll](https://en.wikipedia.org/wiki/Dynamic-link_library)만
-  * [[tg_rom.dll]] : [[tg_lpu237_fw.dll]] 에서 사용하는 [dll](https://en.wikipedia.org/wiki/Dynamic-link_library) 로 rom 파일을 편하게 사용 할 수 있는 함수를 지원.
-  * [[tg_lpu237_dll.dll]] : 기존 [[tg_lpu237_dll.dll]] 을 coffee manager 기반에서 사용 할 수 있도록 수정한 lpu237 장비를 위한 [dll](https://en.wikipedia.org/wiki/Dynamic-link_library). 
-  * [[tg_lpu237_fw.dll]] : lpu237 bootloader를 사용 할 수 있는 [[native dll]]. 내부적으로 [[tg_rom.dll]]를 바인딩해서 사용함.
-  * [[tg_rom.dll]] : rom 파일을 편하게 사용 할 수 있는 함수를 지원하는 [dll](https://en.wikipedia.org/wiki/Dynamic-link_library).
-  * [[tg_lpu237_ibutton.dll]] : 기존 [[tg_lpu237_ibutton.dll]] 을 coffee manager 기반에서 사용 할 수 있도록 수정한 lpu237 장비를 위한 라이브러리. 
-* %ProgramFiles%\\elpusk\\00000006\\coffee_manager\\dll\\x64 : 64비트 [dll](https://en.wikipedia.org/wiki/Dynamic-link_library)만
-  * [[tg_rom.dll]] : [[tg_lpu237_fw.dll]] 에서 사용하는 [dll](https://en.wikipedia.org/wiki/Dynamic-link_library) 로 rom 파일을 편하게 사용 할 수 있는 함수를 지원.
-  * [[tg_lpu237_dll.dll]] : 기존 [[tg_lpu237_dll.dll]] 을 coffee manager 기반에서 사용 할 수 있도록 수정한 lpu237 장비를 위한 [dll](https://en.wikipedia.org/wiki/Dynamic-link_library). 
-  * [[tg_lpu237_fw.dll]] : lpu237 bootloader를 사용 할 수 있는 [[native dll]]. 내부적으로 [[tg_rom.dll]]를 바인딩해서 사용함.
-  * [[tg_rom.dll]] : rom 파일을 편하게 사용 할 수 있는 함수를 지원하는 [dll](https://en.wikipedia.org/wiki/Dynamic-link_library).
-  * [[tg_lpu237_ibutton.dll]] : 기존 [[tg_lpu237_ibutton.dll]] 을 coffee manager 기반에서 사용 할 수 있도록 수정한 lpu237 장비를 위한 라이브러리. 
+* %ProgramFiles%\\elpusk\\00000006\\coffee_manager\\dll\\x86 : 32 bits [dll](https://en.wikipedia.org/wiki/Dynamic-link_library) only
+  * [[tg_rom.dll]] : It consists of functions that support the rom file format and is used in [[tg_lpu237_fw.dll]].
+  * [[tg_lpu237_dll.dll]] : A library to support reading msr in coffee manager. 
+  * [[tg_lpu237_fw.dll]] : A library that supports the lpu237 bootloader using [[tg_rom.dll]].
+  * [[tg_lpu237_ibutton.dll]] : A library to support reading i-button in coffee manager.  
+* %ProgramFiles%\\elpusk\\00000006\\coffee_manager\\dll\\x64 : 64 bits [dll](https://en.wikipedia.org/wiki/Dynamic-link_library) only
+  * [[tg_rom.dll]] : It consists of functions that support the rom file format and is used in [[tg_lpu237_fw.dll]].
+  * [[tg_lpu237_dll.dll]] : A library to support reading msr in coffee manager. 
+  * [[tg_lpu237_fw.dll]] : A library that supports the lpu237 bootloader using [[tg_rom.dll]].
+  * [[tg_lpu237_ibutton.dll]] : A library to support reading i-button in coffee manager.  
 
 ## Debian12 : coffee-manager-2nd_2.0_amd64.deb
 * installation : `dpkg -i coffee-manager-2nd_2.0_amd64.deb`
