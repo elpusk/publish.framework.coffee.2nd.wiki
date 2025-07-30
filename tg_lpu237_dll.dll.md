@@ -1,8 +1,86 @@
 This dynamic library provides LPU237 MSR functionality to native applications.
 
-the starting version is from v6.0.( secure websocket client type )
-- Windows : tg_lpu237_dll.dll ( 32 bits and 64 bits )
-- Linux : tg_lpu237_dll.so ( 64 bits )
+- the starting version is from v6.0.( secure websocket client type )
+  - Windows : tg_lpu237_dll.dll ( 32 bits and 64 bits )
+  - Linux : tg_lpu237_dll.so ( 64 bits )
+
+# prototype 
+## unsigned long _CALLTYPE_ LPU237_dll_on()
+- win & linux 
+- initialize this library.
+- this function must be called before using another ,only one time. 
+
+## unsigned long _CALLTYPE_ LPU237_dll_off()
+- win & linux
+- deinitialize this library.
+- this function must be called before terminating a application to release all resource of thi s library,only one time. 
+
+## unsigned long _CALLTYPE_ LPU237_get_list(wchar_t* ssDevPaths)
+- win & linux
+- get all connected lpu237 msr path.
+
+## unsigned long _CALLTYPE_ LPU237_get_list_w(wchar_t* ssDevPaths);
+- win
+- deprecated, the new project don't use this function.
+- get all connected lpu237 msr path.
+
+## unsigned long _CALLTYPE_ LPU237_get_list_a(char* ssDevPaths);
+- win
+- deprecated, the new project don't use this function.
+- get all connected lpu237 msr path.
+
+## HANDLE _CALLTYPE_ LPU237_open(const wchar_t* sDevPath);
+- win & linux
+- open a lpu237 msr communication channel with device path.
+
+## HANDLE _CALLTYPE_ LPU237_open_w(const wchar_t* sDevPath);
+- win
+- deprecated, the new project don't use this function.
+- open a lpu237 msr communication channel with device path.
+
+## HANDLE _CALLTYPE_ LPU237_open_a(const char* sDevPath);
+- win
+- deprecated, the new project don't use this function.
+- open a lpu237 msr communication channel with device path.
+
+## unsigned long _CALLTYPE_ LPU237_close(HANDLE hDev);
+- win & linux
+- close a lpu237 msr communication channel.
+
+## unsigned long _CALLTYPE_ LPU237_enable(HANDLE hDev);
+- win & linux
+- when msr reading event is occurred, receive a magnetic card data.
+
+## unsigned long _CALLTYPE_ LPU237_disable(HANDLE hDev);
+- win & linux
+- although a msr reading event is occurred, ignore a magnetic card data.
+
+## unsigned long _CALLTYPE_ LPU237_cancel_wait_swipe(HANDLE hDev);
+- win & linux
+- cancel the waiting a msr reading event.
+
+## unsigned long _CALLTYPE_ LPU237_wait_swipe_with_waits(HANDLE hDev);
+- win
+- deprecated, the new project don't use this function.
+- starts the waiting a msr reading event with sync style.
+
+## unsigned long _CALLTYPE_ LPU237_wait_swipe_with_callback(HANDLE hDev, type_callback pFun, void* pParameter);
+- win & linux
+- starts the waiting a msr reading event with callabck async style.
+
+## unsigned long _CALLTYPE_ LPU237_wait_swipe_with_message(HANDLE hDev, HWND hWnd, UINT nMsg);
+- win
+- deprecated, the new project don't use this function.
+- starts the waiting a msr reading event with Windows message style.
+
+## unsigned long _CALLTYPE_ LPU237_get_data(unsigned long dwBufferIndex, unsigned long dwIsoTrack, unsigned char* sTrackData);
+- win & linux
+- get the received  magnetic card data.
+
+## unsigned long _CALLTYPE_ LPU237_get_id(HANDLE hDev, unsigned char* sId);
+- win & linux
+- get the opened device UID.
+
 
 # header file( included file - [[mp_os_type.h]])
 ```cpp
