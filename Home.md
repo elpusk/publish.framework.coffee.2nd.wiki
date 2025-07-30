@@ -11,7 +11,7 @@ coffee manager will only be built for Windows x86, x64, Debian 12 x64, and Ubunt
 
 # Files installed in the distribution version
 * Executable files- [[elpusk-hid-d.exe]], [[coffee_service.exe]]
-* Library files - [[tg_lpu237_dll.dll]], [[tg_lpu237_ibutton.dll]]
+* Library files - [[tg_lpu237_dll.dll]], [[tg_lpu237_ibutton.dll]],  [[tg_lpu237_fw.dll]]
 * Initialization files - [[elpusk-hid-d.json]], [[tg_lpu237_dll.ini]], [[tg_lpu237_ibutton.ini]], [[coffee_service.json]]
 * Certificate-related files - [[coffee_server.crt]], [[coffee_server.key]]
 
@@ -40,6 +40,12 @@ coffee manager will only be built for Windows x86, x64, Debian 12 x64, and Ubunt
   * [[tg_lpu237_ibutton.ini]] tg_lpu237_ibutton.dll Initialization file.
 * %ProgramData%\\elpusk\\00000006\\coffee_manager\\tg_lpu237_ibutton\\log
   * Log file storage for [[tg_lpu237_ibutton.dll]].
+
+* %ProgramData%\\elpusk\\00000006\\coffee_manager\\tg_lpu237_fw\\
+  * [[tg_lpu237_fw.ini]] tg_lpu237_fw.dll Initialization file.
+* %ProgramData%\\elpusk\\00000006\\coffee_manager\\tg_lpu237_fw\\log
+  * Log file storage for [[tg_lpu237_fw.dll]].
+
 * %ProgramFiles%\\elpusk\\00000006\\coffee_manager\\bin\\
   * [[elpusk-hid-d.exe]] : Server and device manager file.
   * [[coffee_service.exe]] : Service program that manages the execution status of [[elpusk-hid-d.exe]].
@@ -60,8 +66,8 @@ coffee manager will only be built for Windows x86, x64, Debian 12 x64, and Ubunt
 * /usr/share/elpusk/programdata/00000006/coffee_manager/elpusk-hid-d
   * [[elpusk-hid-d.json]] : [[elpusk-hid-d]] 초기화 파일.
 * /usr/share/elpusk/programdata/00000006/coffee_manager/data/server/
-  * [[coffee_server.crt]] : 서버([[elpusk-hid-d]]) 의 인증서.
-  * [[coffee_server.key]] : 서버([[elpusk-hid-d]]) 의 개인키 파일.
+  * [[coffee_server.crt]] : 서버([[elpusk-hid-d]]) 의 certificate.
+  * [[coffee_server.key]] : 서버([[elpusk-hid-d]]) 의 private key file.
 * /usr/share/elpusk/programdata/00000006/coffee_manager/root/
   * [[elpusk-hid-d]]의 virtual drive 의 root 폴더.
 * /usr/share/elpusk/programdata/00000006/coffee_manager/root/temp/
@@ -69,25 +75,33 @@ coffee manager will only be built for Windows x86, x64, Debian 12 x64, and Ubunt
 * /var/log/elpusk/00000006/coffee_manager/elpusk-hid-d/
   * [[elpusk-hid-d]] 로그 파일 저장.
 * /usr/share/elpusk/programdata/00000006/coffee_manager/tg_lpu237_dll/
-  * [[tg_lpu237_dll.ini]] tg_lpu237_dll.so 초기화 파일.
+  * [[tg_lpu237_dll.ini]] libtg_lpu237_dll.so 초기화 파일.
 * /var/log/elpusk/00000006/coffee_manager/tg_lpu237_dll/
-  * [[tg_lpu237_dll.so]] 로그 파일 저장.(executed by root)
+  * [[libtg_lpu237_dll.so]] 로그 파일 저장.(executed by root)
 * ~/.elpusk/log/00000006/coffee_manager/tg_lpu237_dll/
-  * [[tg_lpu237_dll.so]] 로그 파일 저장.(executed by another)
+  * [[libtg_lpu237_dll.so]] 로그 파일 저장.(executed by another)
+
 * /usr/share/elpusk/programdata/00000006/coffee_manager/tg_lpu237_ibutton/
-  * [[tg_lpu237_ibutton.ini]] tg_lpu237_ibutton.so 초기화 파일.
+  * [[tg_lpu237_ibutton.ini]] libtg_lpu237_ibutton.so 초기화 파일.
 * /var/log/elpusk/00000006/coffee_manager/tg_lpu237_ibutton/
-  * [[tg_lpu237_ibutton.so]] 로그 파일 저장.(executed by root)
+  * [[libtg_lpu237_ibutton.so]] 로그 파일 저장.(executed by root)
 * ~/.elpusk/log/00000006/coffee_manager/tg_lpu237_ibutton/
-  * [[tg_lpu237_ibutton.so]] 로그 파일 저장.(executed by another)
+  * [[libtg_lpu237_ibutton.so]] 로그 파일 저장.(executed by another)
+
+* /usr/share/elpusk/programdata/00000006/coffee_manager/tg_lpu237_fw/
+  * [[tg_lpu237_fw.ini]] libtg_lpu237_fw.so 초기화 파일.
+* /var/log/elpusk/00000006/coffee_manager/tg_lpu237_fw/
+  * [[libtg_lpu237_fw.so]] 로그 파일 저장.(executed by root)
+* ~/.elpusk/log/00000006/coffee_manager/tg_lpu237_fw/
+  * [[libtg_lpu237_fw.so]] 로그 파일 저장.(executed by another)
+
 * /usr/share/elpusk/program/00000006/coffee_manager/bin/
   * [[elpusk-hid-d]] : 서버 및 장비 관리자 파일.
 * /usr/share/elpusk/program/00000006/coffee_manager/so/ : SO file 만
-  * [[tg_rom.so]] : [[tg_lpu237_fw.so]] 에서 사용하는 so file 로 rom 파일을 편하게 사용 할 수 있는 함수를 지원.
-  * [[tg_lpu237_dll.so]] : windows의 기존 [[tg_lpu237_dll.dll]] 기능에 대응 하는 so file. 
-  * [[tg_lpu237_fw.so]] : lpu237 bootloader를 사용 할 수 있는 so file. 내부적으로 [[tg_rom.so]]를 바인딩해서 사용함.
-  * [[tg_rom.so]] : rom 파일을 편하게 사용 할 수 있는 함수를 지원하는 so file.
-  * [[tg_lpu237_ibutton.so]] : windows의 기존 [[tg_lpu237_ibutton.dll]] 기능에 대응 하는 so file.
+  * [[libtg_rom.so]] : [[libtg_lpu237_fw.so]] 에서 사용하는 so file 로 rom 파일을 편하게 사용 할 수 있는 함수를 지원.
+  * [[libtg_lpu237_dll.so]] : windows의 기존 [[tg_lpu237_dll.dll]] 기능에 대응 하는 so file. 
+  * [[libtg_lpu237_fw.so]] : lpu237 bootloader를 사용 할 수 있는 so file. 내부적으로 [[libtg_rom.so]]를 바인딩해서 사용함.
+  * [[libtg_lpu237_ibutton.so]] : windows의 기존 [[tg_lpu237_ibutton.dll]] 기능에 대응 하는 so file.
 
 # 문제점
 * [firefox](https://ko.wikipedia.org/wiki/모질라_파이어폭스) 에서 사용 하려면, [firefox](https://ko.wikipedia.org/wiki/모질라_파이어폭스) 설정을 변경해야 함.
