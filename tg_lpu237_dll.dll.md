@@ -31,7 +31,7 @@ This dynamic library provides LPU237 MSR functionality to native applications.
 
 ## HANDLE _CALLTYPE_ LPU237_open(const wchar_t* sDevPath);
 - win & linux
-- open a lpu237 msr communication channel with device path.
+- open a lpu237 msr communication channel with device path exclusively.
 
 ## HANDLE _CALLTYPE_ LPU237_open_w(const wchar_t* sDevPath);
 - win
@@ -41,7 +41,7 @@ This dynamic library provides LPU237 MSR functionality to native applications.
 ## HANDLE _CALLTYPE_ LPU237_open_a(const char* sDevPath);
 - win
 - deprecated, the new project don't use this function.
-- open a lpu237 msr communication channel with device path.
+- open a lpu237 msr communication channel with device path exclusively.
 
 ## unsigned long _CALLTYPE_ LPU237_close(HANDLE hDev);
 - win & linux
