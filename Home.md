@@ -64,50 +64,49 @@ coffee manager will only be built for Windows x86, x64, Debian 12 x64, and Ubunt
 * installation : `dpkg -i coffee-manager-2nd_2.0_amd64.deb`
 * uninstallation : `sudo dpkg -P coffee-manager-2nd`
 * /usr/share/elpusk/programdata/00000006/coffee_manager/elpusk-hid-d
-  * [[elpusk-hid-d.json]] : [[elpusk-hid-d]] 초기화 파일.
+  * [[elpusk-hid-d.json]] : [[elpusk-hid-d]] Initialization file.
 * /usr/share/elpusk/programdata/00000006/coffee_manager/data/server/
-  * [[coffee_server.crt]] : 서버([[elpusk-hid-d]]) 의 certificate.
-  * [[coffee_server.key]] : 서버([[elpusk-hid-d]]) 의 private key file.
+  * [[coffee_server.crt]] : server([[elpusk-hid-d]]) certificate.
+  * [[coffee_server.key]] : server([[elpusk-hid-d]]) private key file.
 * /usr/share/elpusk/programdata/00000006/coffee_manager/root/
-  * [[elpusk-hid-d]]의 virtual drive 의 root 폴더.
+  * Root folder of the virtual drive for [[elpusk-hid-d]].
 * /usr/share/elpusk/programdata/00000006/coffee_manager/root/temp/
-  * [[elpusk-hid-d]]에서 사용 하는 임시 폴더.
+  * Temporary folder used by [[elpusk-hid-d]].
 * /var/log/elpusk/00000006/coffee_manager/elpusk-hid-d/
-  * [[elpusk-hid-d]] 로그 파일 저장.
+  * Log file storage for [[elpusk-hid-d]].
 * /usr/share/elpusk/programdata/00000006/coffee_manager/tg_lpu237_dll/
-  * [[tg_lpu237_dll.ini]] libtg_lpu237_dll.so 초기화 파일.
+  * [[tg_lpu237_dll.ini]] libtg_lpu237_dll.so Initialization file.
 * /var/log/elpusk/00000006/coffee_manager/tg_lpu237_dll/
-  * [[libtg_lpu237_dll.so]] 로그 파일 저장.(executed by root)
+  * Log file storage for [[libtg_lpu237_dll.so]].(executed by root)
 * ~/.elpusk/log/00000006/coffee_manager/tg_lpu237_dll/
-  * [[libtg_lpu237_dll.so]] 로그 파일 저장.(executed by another)
+  * Log file storage for [[libtg_lpu237_dll.so]].(executed by another)
 
 * /usr/share/elpusk/programdata/00000006/coffee_manager/tg_lpu237_ibutton/
-  * [[tg_lpu237_ibutton.ini]] libtg_lpu237_ibutton.so 초기화 파일.
+  * [[tg_lpu237_ibutton.ini]] libtg_lpu237_ibutton.so Initialization file.
 * /var/log/elpusk/00000006/coffee_manager/tg_lpu237_ibutton/
-  * [[libtg_lpu237_ibutton.so]] 로그 파일 저장.(executed by root)
+  * Log file storage for [[libtg_lpu237_ibutton.so]].(executed by root)
 * ~/.elpusk/log/00000006/coffee_manager/tg_lpu237_ibutton/
-  * [[libtg_lpu237_ibutton.so]] 로그 파일 저장.(executed by another)
+  * Log file storage for [[libtg_lpu237_ibutton.so]].(executed by another)
 
 * /usr/share/elpusk/programdata/00000006/coffee_manager/tg_lpu237_fw/
-  * [[tg_lpu237_fw.ini]] libtg_lpu237_fw.so 초기화 파일.
+  * [[tg_lpu237_fw.ini]] libtg_lpu237_fw.so Initialization file.
 * /var/log/elpusk/00000006/coffee_manager/tg_lpu237_fw/
-  * [[libtg_lpu237_fw.so]] 로그 파일 저장.(executed by root)
+  * Log file storage for [[libtg_lpu237_fw.so]].(executed by root)
 * ~/.elpusk/log/00000006/coffee_manager/tg_lpu237_fw/
-  * [[libtg_lpu237_fw.so]] 로그 파일 저장.(executed by another)
+  * Log file storage for [[libtg_lpu237_fw.so]].(executed by another)
 
 * /usr/share/elpusk/program/00000006/coffee_manager/bin/
-  * [[elpusk-hid-d]] : 서버 및 장비 관리자 파일.
+  * [[elpusk-hid-d]] : secure websocket server and device manager..
 * /usr/share/elpusk/program/00000006/coffee_manager/so/ : SO file 만
-  * [[libtg_rom.so]] : [[libtg_lpu237_fw.so]] 에서 사용하는 so file 로 rom 파일을 편하게 사용 할 수 있는 함수를 지원.
-  * [[libtg_lpu237_dll.so]] : windows의 기존 [[tg_lpu237_dll.dll]] 기능에 대응 하는 so file. 
-  * [[libtg_lpu237_fw.so]] : lpu237 bootloader를 사용 할 수 있는 so file. 내부적으로 [[libtg_rom.so]]를 바인딩해서 사용함.
-  * [[libtg_lpu237_ibutton.so]] : windows의 기존 [[tg_lpu237_ibutton.dll]] 기능에 대응 하는 so file.
+  * [[libtg_rom.so]] : be used by [[libtg_lpu237_fw.so]]. for supporting, rom file operatoin.
+  * [[libtg_lpu237_dll.so]] : so file that corresponds to the tg_lpu237_dll.dll of Windows.
+  * [[libtg_lpu237_fw.so]] : so file that supports the lpu237 bootloader. It internally binds and uses libtg_rom.so.
+  * [[libtg_lpu237_ibutton.so]] : so file that corresponds to the tg_lpu237_ibutton.dll of Windows.
 
-# 문제점
-* [firefox](https://ko.wikipedia.org/wiki/모질라_파이어폭스) 에서 사용 하려면, [firefox](https://ko.wikipedia.org/wiki/모질라_파이어폭스) 설정을 변경해야 함.
-* 제거 시, `sudo dpkg -P coffee-manager-2nd` 하면, 제거 실패 할 때 있음. htop 으로 보면, elpusk-hid-d 가 계속 살아 있음.  다시 시도 하면, 제거 됨.  
+# Problems
+* To use it in [firefox](https://en.wikipedia.org/wiki/Firefox), you need to manually change [firefox](https://en.wikipedia.org/wiki/Firefox) settings.
 
-# 현재 기능
-* lpu237 장비만 인식.
-* wss 로 connect, disconnect, get device list, open close, send, receive, transmit, cancel 사용 가능.
-* 인스톨시 self-signed root ca 인증서 자동 발급 후, 자동 등록 가능.
+# The current features
+* supports lpu237 only.
+* connect, disconnect, get device list, open close, send, receive, transmit and cancel can be used to wss.
+* A self-signed root CA certificate is automatically issued and registered during installation.
