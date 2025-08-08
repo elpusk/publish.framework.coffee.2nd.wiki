@@ -61,7 +61,7 @@ coffee manager will only be built for Windows x86, x64, Debian 12 x64, and Ubunt
   * [[tg_lpu237_ibutton.dll]] : A library to support reading i-button in coffee manager.  
 
 ## Debian12 : coffee-manager-2nd_2.0_amd64.deb
-* installation : `dpkg -i coffee-manager-2nd_2.0_amd64.deb`
+* installation : `sudo dpkg -i coffee-manager-2nd_2.0_amd64.deb`
 * uninstallation : `sudo dpkg -P coffee-manager-2nd`
 * /usr/share/elpusk/programdata/00000006/coffee_manager/elpusk-hid-d
   * [[elpusk-hid-d.json]] : [[elpusk-hid-d]] Initialization file.
