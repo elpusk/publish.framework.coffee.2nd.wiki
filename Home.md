@@ -4,7 +4,7 @@ Welcome to the publish.framework.coffee.2nd wiki!
 
 This project aims to implement a platform for communication with custom USB HID devices using a secure WebSocket protocol.
 
-coffee manager will only be built for Windows x86, x64, Debian 12 x64, and Ubuntu 24.04 LTS.
+coffee manager will only be built for Windows11 x86, x64, Debian 12 x64, and Ubuntu 24.04 LTS.
 
 <img width="705" height="364" alt="image" src="https://github.com/user-attachments/assets/8707add3-fc98-4a11-b1ad-2daafc4eb04c" />
 
