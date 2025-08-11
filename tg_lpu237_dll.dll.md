@@ -3,6 +3,7 @@ This dynamic library provides LPU237 MSR functionality to native applications.
 - the starting version is from v6.0.( secure websocket client type )
   - Windows : tg_lpu237_dll.dll ( 32 bits and 64 bits )
   - Linux : libtg_lpu237_dll.so ( 64 bits )
+- Mutually exclusive use : To communicate with an LPU237, if one process opens a communication channel using `LPU237_open()`, another process cannot open a communication channel.
 
 # prototype 
 ## unsigned long _CALLTYPE_ LPU237_dll_on()
