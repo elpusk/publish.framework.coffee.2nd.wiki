@@ -356,3 +356,5 @@ extern "C" {
 	*/
 	unsigned long _CALLTYPE_ LPU237_get_id(HANDLE hDev, unsigned char* sId);
 ```
+# simple transaction diagram
+<img width="788" height="800" alt="image" src="https://github.com/user-attachments/assets/f305942a-d077-435e-8864-e405068b86c4" />
