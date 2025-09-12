@@ -11,7 +11,7 @@ coffee manager will only be built for Windows11 x86, x64, Debian 12 x64, and Ubu
 
 # Files installed in the distribution version
 * Executable files- [[elpusk-hid-d.exe]], [[coffee_service.exe]], [[lpu230_update]]
-* Library files - [[tg_lpu237_dll.dll]], [[tg_lpu237_ibutton.dll]],  [[tg_lpu237_fw.dll]]
+* Library files - [[dev_lib.dll]], [[tg_lpu237_dll.dll]], [[tg_lpu237_ibutton.dll]],  [[tg_lpu237_fw.dll]]
 * Initialization files - [[elpusk-hid-d.json]], [[tg_lpu237_dll.ini]], [[tg_lpu237_ibutton.ini]], [[coffee_service.json]]
 * Certificate-related files - [[coffee_server.crt]], [[coffee_server.key]]
 
@@ -50,11 +50,13 @@ coffee manager will only be built for Windows11 x86, x64, Debian 12 x64, and Ubu
   * [[elpusk-hid-d.exe]] : Server and device manager file.
   * [[coffee_service.exe]] : Service program that manages the execution status of [[elpusk-hid-d.exe]].
 * %ProgramFiles%\\elpusk\\00000006\\coffee_manager\\dll\\x86 : 32 bits [dll](https://en.wikipedia.org/wiki/Dynamic-link_library) only
+  * [[dev_lib.dll]] : For device io, this is used in [[elpusk-hid-d.exe]]
   * [[tg_rom.dll]] : It consists of functions that support the rom file format and is used in [[tg_lpu237_fw.dll]].
   * [[tg_lpu237_dll.dll]] : A library to support reading msr in coffee manager. 
   * [[tg_lpu237_fw.dll]] : A library that supports the lpu237 bootloader using [[tg_rom.dll]].
   * [[tg_lpu237_ibutton.dll]] : A library to support reading i-button in coffee manager.  
 * %ProgramFiles%\\elpusk\\00000006\\coffee_manager\\dll\\x64 : 64 bits [dll](https://en.wikipedia.org/wiki/Dynamic-link_library) only
+  * [[dev_lib.dll]] : For device io, this is used in [[elpusk-hid-d.exe]]
   * [[tg_rom.dll]] : It consists of functions that support the rom file format and is used in [[tg_lpu237_fw.dll]].
   * [[tg_lpu237_dll.dll]] : A library to support reading msr in coffee manager. 
   * [[tg_lpu237_fw.dll]] : A library that supports the lpu237 bootloader using [[tg_rom.dll]].
@@ -98,6 +100,7 @@ coffee manager will only be built for Windows11 x86, x64, Debian 12 x64, and Ubu
 * /usr/share/elpusk/program/00000006/coffee_manager/bin/
   * [[elpusk-hid-d]] : secure websocket server and device manager..
 * /usr/share/elpusk/program/00000006/coffee_manager/so/ : SO file 만
+  * [[dev_lib.dll]] : For device io, this is used in [[elpusk-hid-d]]
   * [[libtg_rom.so]] : be used by [[libtg_lpu237_fw.so]]. for supporting, rom file operatoin.
   * [[libtg_lpu237_dll.so]] : so file that corresponds to the tg_lpu237_dll.dll of Windows.
   * [[libtg_lpu237_fw.so]] : so file that supports the lpu237 bootloader. It internally binds and uses libtg_rom.so.
