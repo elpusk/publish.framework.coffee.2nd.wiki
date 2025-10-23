@@ -26,7 +26,7 @@ The program can be launched with several command-line options:
 * --quiet or -q: Activates a silent mode where no screen is displayed, and only a log file is created. This cannot be used with --quietabsolute.
 * --quietabsolute or -qa: Activates a fully silent mode with no screen display and no log file creation. This cannot be used with --quiet.
 * --mmd1100_iso_mode: Sets the MMD1100 device to ISO mode after the update. This cannot be used with --mmd1100_binary_mode.
-* --mmd1100_binary_mode: Sets the MMD1100 device to Binary mode after the update. This cannot be used with --mmd1100_iso_mode.
+* ~~--mmd1100_binary_mode: Sets the MMD1100 device to Binary mode after the update. This cannot be used with --mmd1100_iso_mode.~~
 
 # Program States and Events
 The program's behavior is defined by its states and the events that trigger transitions between them.
