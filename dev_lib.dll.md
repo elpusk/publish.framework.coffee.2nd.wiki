@@ -118,40 +118,28 @@ set blocking mode.(hid_set_nonblocking())
 * send data to device.(hid_write())
 * p_instance - the return of dev_lib_constrcutor().
 * n_primitive_map_index - primitive type map index(m_map_hid_dev)
-
-
-## int _CALLTYPE_ dev_lib_api_read(void* p_instance, int n_primitive_map_index, unsigned char* data, size_t length, size_t n_report);
-* win & linux
-* p_instance - the return of dev_lib_constrcutor().
 * data - the buffer of tx data.
 * length - the size of data(unit byte)
 * next - type_next_io : _mp::type_next_io type
 * return -1 : error, else : the size of sent data(on buf).
 
+## int _CALLTYPE_ dev_lib_api_read(void* p_instance, int n_primitive_map_index, unsigned char* data, size_t length, size_t n_report);
+* win & linux
+* receive data from device.(hid_read())
+* p_instance - the return of dev_lib_constrcutor().
+* n_primitive_map_index - primitive type map index(m_map_hid_dev)
+* data- the buffer of rx data.
+* length - the size of data buffer(unit byte)
+* n_report - the size of in report data.
+* return -1 : error, else : the size of received data(on data).
+
 ## const wchar_t* _CALLTYPE_ dev_lib_api_error(void* p_instance, int n_primitive_map_index);
 * win & linux
+* get last error string(hid_error())
 * p_instance - the return of dev_lib_constrcutor().
+* n_primitive_map_index - primitive type map index(m_map_hid_dev)
+* return
+  - 0 : error
+  - else : unicode string buffer(error description)
+  - _**Don't free return memory.**_
 
-## void _CALLTYPE_ dev_lib_set_req_q_check_interval_in_child(void* p_instance, long long n_interval_mmsec);
-* win & linux
-* p_instance - the return of dev_lib_constrcutor().
-
-## void _CALLTYPE_ dev_lib_set_hid_write_interval_in_child(void* p_instance, long long n_interval_mmsec);
-* win & linux
-* p_instance - the return of dev_lib_constrcutor().
-
-## void _CALLTYPE_ dev_lib_set_hid_read_interval_in_child(void* p_instance, long long n_interval_mmsec);
-* win & linux
-* p_instance - the return of dev_lib_constrcutor().
-
-## long long _CALLTYPE_ dev_lib_get_req_q_check_interval_in_child(void* p_instance);
-* win & linux
-* p_instance - the return of dev_lib_constrcutor().
-
-## long long _CALLTYPE_ dev_lib_get_hid_write_interval_in_child(void* p_instance);
-* win & linux
-* p_instance - the return of dev_lib_constrcutor().
-
-## long long _CALLTYPE_ dev_lib_get_hid_read_interval_in_child(void* p_instance);
-* win & linux
-* p_instance - the return of dev_lib_constrcutor().
