@@ -72,6 +72,7 @@ The following table shows the transitions between states based on events. "x" in
 | e-sfirm-o | x | x | x | s-sellast | x | x | x | x |
 | e-sfirm-c | x | x | x | s-selfile | x | x | x | x |
 | e-slast-o | x | x | x | x | s-ing | x | x | x |
+| "(auto mode) | x | s-ing | x | x | x | x | x | x |
 | e-slast-c | x | x | x | x | s-selfirm | x | x | x |
 | e-ustep-s | x | x | x | x | x | s-ing | x | x |
 | e-ustep-e | x | x | x | x | x | s-ecom | x | x |
