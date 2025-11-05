@@ -78,4 +78,4 @@ The following table shows the transitions between states based on events. "x" in
 | e-ustep-e | x | x | x | x | x | s-ecom | x | x |
 | e-ulstep-s | x | x | x | x | x | s-scom | x | x |
 | e-ulstep-e | x | x | x | x | x | s-ecom | x | x |
-| e-exit | x | x | x | x | x | x | s-unini | s-unini |
+| e-exit | x | s-unini | x | x | x | x | s-unini | s-unini |
