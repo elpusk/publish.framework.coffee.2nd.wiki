@@ -7,7 +7,7 @@ The user interface is composed of several key elements:
 - Title String Box: Located at the top, it displays the program name, version, and the absolute path of the selected ROM or BIN file. The program name is always "lpu230_update," and the version is in the format "v1.2," showing major and minor versions.
 - Main Button: This button can display either "Update" or "Exit". Selecting "Update" starts the firmware update, while selecting "Exit" closes the program.
 - Main Progress Bar: Shows the progress of the firmware update.
-<img width="911" height="515" alt="image" src="https://github.com/user-attachments/assets/4ae92142-cf59-4e25-bb96-ef1d463f9449" />
+<img width="967" height="464" alt="image" src="https://github.com/user-attachments/assets/497c1747-b250-4a3a-983a-1a514b3ee1a8" />
 <img width="900" height="507" alt="image" src="https://github.com/user-attachments/assets/d0ceb20c-af5d-4d27-a3ea-ebe26a567dbb" />
 <img width="932" height="525" alt="image" src="https://github.com/user-attachments/assets/268fb2ba-d88a-4a76-8b90-743e1ff965df" />
 
