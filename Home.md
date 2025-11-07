@@ -15,7 +15,7 @@ coffee manager will only be built for Windows11 x86, x64, Debian 12 x64, and Ubu
 * Certificate-related files - [[coffee_server.crt]], [[coffee_server.key]]
 
 # The folder structure after installation is as follows:
-## Windows11 : coffee-manager-2nd_2.0_amd64.msi, coffee-manager-2nd_2.0_x86.msi
+## Windows11 : coffee-manager-2nd_2.x_amd64.msi, coffee-manager-2nd_2.x_x86.msi
 * %ProgramData%\\elpusk\\00000006\\coffee_manager\\elpusk-hid-d
   * [[elpusk-hid-d.json]] : [[elpusk-hid-d.exe]] Initialization file.
 * %ProgramData%\\elpusk\\00000006\\coffee_manager\\data\\server\\
@@ -48,21 +48,24 @@ coffee manager will only be built for Windows11 x86, x64, Debian 12 x64, and Ubu
 * %ProgramFiles%\\elpusk\\00000006\\coffee_manager\\bin\\
   * [[elpusk-hid-d.exe]] : Server and device manager file.
   * [[coffee_service.exe]] : Service program that manages the execution status of [[elpusk-hid-d.exe]].
+  * [[lpu230_update]] : lpu23x device firmware update program.(from pkg v2.1)
+
 * %ProgramFiles%\\elpusk\\00000006\\coffee_manager\\dll\\x86 : 32 bits [dll](https://en.wikipedia.org/wiki/Dynamic-link_library) only
-  * [[dev_lib.dll]] : For device io, this is used in [[elpusk-hid-d.exe]]
-  * [[tg_rom.dll]] : It consists of functions that support the rom file format and is used in [[tg_lpu237_fw.dll]].
+  * [[dev_lib.dll]] : For device io, this is used in [[elpusk-hid-d.exe]] and [[lpu230_update]]
+  * [[tg_rom.dll]] : It consists of functions that support the rom file format and is used in [[tg_lpu237_fw.dll]] and [[lpu230_update]].
   * [[tg_lpu237_dll.dll]] : A library to support reading msr in coffee manager. 
-  * [[tg_lpu237_fw.dll]] : A library that supports the lpu237 bootloader using [[tg_rom.dll]].
-  * [[tg_lpu237_ibutton.dll]] : A library to support reading i-button in coffee manager.  
-* %ProgramFiles%\\elpusk\\00000006\\coffee_manager\\dll\\x64 : 64 bits [dll](https://en.wikipedia.org/wiki/Dynamic-link_library) only
-  * [[dev_lib.dll]] : For device io, this is used in [[elpusk-hid-d.exe]]
-  * [[tg_rom.dll]] : It consists of functions that support the rom file format and is used in [[tg_lpu237_fw.dll]].
-  * [[tg_lpu237_dll.dll]] : A library to support reading msr in coffee manager. 
-  * [[tg_lpu237_fw.dll]] : A library that supports the lpu237 bootloader using [[tg_rom.dll]].
+  * ~~[[tg_lpu237_fw.dll]] : A library that supports the lpu237 bootloader using [[tg_rom.dll]].~~
   * [[tg_lpu237_ibutton.dll]] : A library to support reading i-button in coffee manager.  
 
-## Debian12 : coffee-manager-2nd_2.0_amd64.deb
-* installation : `sudo dpkg -i coffee-manager-2nd_2.0_amd64.deb`
+* %ProgramFiles%\\elpusk\\00000006\\coffee_manager\\dll\\x64 : 64 bits [dll](https://en.wikipedia.org/wiki/Dynamic-link_library) only
+  * [[dev_lib.dll]] : For device io, this is used in [[elpusk-hid-d.exe]] and [[lpu230_update]]
+  * [[tg_rom.dll]] : It consists of functions that support the rom file format and is used in [[tg_lpu237_fw.dll]] and [[lpu230_update]].
+  * [[tg_lpu237_dll.dll]] : A library to support reading msr in coffee manager. 
+  * ~~[[tg_lpu237_fw.dll]] : A library that supports the lpu237 bootloader using [[tg_rom.dll]].~~
+  * [[tg_lpu237_ibutton.dll]] : A library to support reading i-button in coffee manager.  
+
+## Debian12 : coffee-manager-2nd_2.x_amd64.deb
+* installation : `sudo dpkg -i coffee-manager-2nd_2.x_amd64.deb`
 * uninstallation : `sudo dpkg -P coffee-manager-2nd`
 * /usr/share/elpusk/programdata/00000006/coffee_manager/elpusk-hid-d
   * [[elpusk-hid-d.json]] : [[elpusk-hid-d]] Initialization file.
@@ -97,12 +100,14 @@ coffee manager will only be built for Windows11 x86, x64, Debian 12 x64, and Ubu
   * Log file storage for [[libtg_lpu237_fw.so]].(executed by another)
 
 * /usr/share/elpusk/program/00000006/coffee_manager/bin/
-  * [[elpusk-hid-d]] : secure websocket server and device manager..
+  * [[elpusk-hid-d]] : secure websocket server and device manager.
+  * [[lpu230_update]] : lpu23x device firmware update program.(from pkg v2.1)
+
 * /usr/share/elpusk/program/00000006/coffee_manager/so/ : SO file 만
-  * [[libdev_lib.so]] : For device io, this is used in [[elpusk-hid-d]]
-  * [[libtg_rom.so]] : be used by [[libtg_lpu237_fw.so]]. for supporting, rom file operatoin.
+  * [[libdev_lib.so]] : For device io, this is used in [[elpusk-hid-d]] and [[lpu230_update]]
+  * [[libtg_rom.so]] : be used by [[lpu230_update]] and [[libtg_lpu237_fw.so]]. for supporting, rom file operatoin.
   * [[libtg_lpu237_dll.so]] : so file that corresponds to the tg_lpu237_dll.dll of Windows.
-  * [[libtg_lpu237_fw.so]] : so file that supports the lpu237 bootloader. It internally binds and uses libtg_rom.so.
+  * ~~[[libtg_lpu237_fw.so]] : so file that supports the lpu237 bootloader. It internally binds and uses libtg_rom.so.~~
   * [[libtg_lpu237_ibutton.so]] : so file that corresponds to the tg_lpu237_ibutton.dll of Windows.
 
 # Problems
@@ -112,3 +117,4 @@ coffee manager will only be built for Windows11 x86, x64, Debian 12 x64, and Ubu
 * supports lpu237 only.
 * connect, disconnect, get device list, open close, send, receive, transmit and cancel can be used to wss.
 * A self-signed root CA certificate is automatically issued and registered during installation.
+* lpu237 device firmware update.
