@@ -102,6 +102,11 @@ coffee manager will only be built for Windows11 x86, x64, Debian 12 x64, and Ubu
 * /usr/share/elpusk/program/00000006/coffee_manager/bin/
   * [[elpusk-hid-d]] : secure websocket server and device manager.
   * [[lpu230_update]] : lpu23x device firmware update program.(from pkg v2.1)
+    - lpu230_update is executed by elpusk-hid-d for firmware updates, or it can be run independently.
+    - The libraries libdev_lib.so and libtg_rom.so used by lpu230_update must be located either in the same directory as lpu230_update or in /usr/share/elpusk/program/00000006/coffee_manager/so/.
+    - lpu230_update must always be executed with root privileges.
+    - When lpu230_update is run from /usr/share/elpusk/program/00000006/coffee_manager/bin/, the log file is created at /var/log/elpusk/00000006/coffee_manager/lpu230_update.
+    - When executed from any other directory, the log file is created in the same directory as the lpu230_update executable.
 
 * /usr/share/elpusk/program/00000006/coffee_manager/so/ : SO file 만
   * [[libdev_lib.so]] : For device io, this is used in [[elpusk-hid-d]] and [[lpu230_update]]
