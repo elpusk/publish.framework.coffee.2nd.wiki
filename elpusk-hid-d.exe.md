@@ -65,7 +65,7 @@ The protocol uses the following data names and values:
   - `"r"`: [[Device receive request]] - Receive data from a specific device.
   - `"t"`: [[Device transmit request]] - Send and receive data to/from a specific device.
   - `"x"`: [[Device cancel request]] - Cancel an ongoing operation on a specific device.
-  - ~~`"0"`: [[Bootloader request]] - Set information or execute the bootloader for the device in use.~~
+  - `"0"`: [[Bootloader request]] - Set information or execute the bootloader for the device in use.
 
 - **in_id**: Numeric type.
   - For USB HID devices, the report number for data to be received from the device.
