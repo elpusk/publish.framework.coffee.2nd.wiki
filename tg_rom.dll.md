@@ -1,0 +1,1 @@
+rom 파일을 편하게 사용 할 수 있는 함수를 지원하는 [dll](https://en.wikipedia.org/wiki/Dynamic-link_library).
