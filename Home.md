@@ -117,6 +117,13 @@ coffee manager will only be built for Windows11 x86, x64, Debian 12 x64, and Ubu
 
 # Problems
 * To use it in [firefox](https://en.wikipedia.org/wiki/Firefox), you need to manually change [firefox](https://en.wikipedia.org/wiki/Firefox) settings.
+  - Even after installing the.deb file, Firefox cannot recognize self-signed certificates due to......
+  - Download the self-signed certificate file (e.g., .crt or .cer format).
+  - Open Firefox, click the menu (☰) → Settings (or Options → Privacy & Security).
+  - Scroll to Certificates, select View Certificates.
+  - Go to the Authorities tab → Import → Choose the certificate file.( /usr/local/share/ca-certificates/ca-coffee_server.crt )
+  - Check "Trust this CA id Identify websites" in "Downloading Certificate" dialog.
+  - Restarts Firefox.(tested v 141.0)
 
 # The current features
 * supports lpu237 only.
