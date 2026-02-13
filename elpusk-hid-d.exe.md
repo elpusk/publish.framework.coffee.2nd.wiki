@@ -50,6 +50,7 @@ The protocol uses the following data names and values:
 
 - **action_code**: String type, specifies the requested action.
   - `"U"`: Used in server responses when the received packet lacks an `action_code`.
+  - `"V"`: [[Get version request]] - Retrieve the version of the current elpusk-hid-d.(1 item string array, "x.y.z" format) - cf 2nd only!
   - `"E"`: [[Echo request]] - elpusk-hid-d echoes the received value as-is.
   - `"L"`: [[Get device list request]] - Retrieve the list of available devices.
   - `"S"`: [[Control show request]] - Don't use request.(Deprecated)
