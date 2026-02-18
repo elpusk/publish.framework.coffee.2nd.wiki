@@ -56,7 +56,7 @@ The protocol uses the following data names and values:
   - `"S"`: [[Control show request]] - Don't use request.(Deprecated)
   - `"P"`: [[Device plugged-in notification]] - Sent to all clients with `request_type` = "S" when a new device is connected.
   - `"C"`: Used only in the JavaScript library to terminate the connection to the server.
-  - `"F"`: [[File operation]] - Perform file operations on the [[elpusk-hid-d virtual drive]].
+  - `"F"`: [[File operation]] - Don't use request.(Deprecated).
   - `"A"`: [[Advance operation]] - Perform advanced functions (e.g., setting or reading session names).
   - ~~`"K"`: [[Kernel operation]] - Send commands to the elpusk-hid-d's [[kernel]].~~
   - `"b"`: [[Independent bootloader request]] - Set information or update firmware for an independent bootloader (not triggered by a bootloader execution command), only for lpu237 device.
