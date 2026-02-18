@@ -58,8 +58,8 @@ The protocol uses the following data names and values:
   - `"C"`: Used only in the JavaScript library to terminate the connection to the server.
   - `"F"`: [[File operation]] - Perform file operations on the [[elpusk-hid-d virtual drive]].
   - `"A"`: [[Advance operation]]  - Don't use request.
-  - `"K"`: [[Kernel operation]] -  - Don't use request.(Deprecated)
-  - `"b"`: [[Independent bootloader request]] - Set information or update firmware for an independent bootloader (not triggered by a bootloader execution command), only for lpu237 device.
+  - `"K"`: [[Kernel operation]] - Don't use request.(Deprecated)
+  - `"b"`: [[Independent bootloader request]] - Don't use request.(Deprecated)
   - `"o"`: [[Device open request]] - Open a specific device.
   - `"c"`: [[Device close request]] - Close a specific device. If `request_type` = "S", indicates the server automatically closed the device due to removal.
   - `"s"`: [[Device send request]] - Send data to a specific device.
