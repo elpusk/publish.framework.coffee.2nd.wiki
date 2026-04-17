@@ -6,7 +6,7 @@ This project aims to implement a platform for communication with custom USB HID 
 
 coffee manager will only be built for Windows11 x86, x64, Debian 12 x64, and Ubuntu 24.04 LTS.
 
-<img width="730" height="643" alt="image" src="https://github.com/user-attachments/assets/d9c97311-7a77-4770-8c2f-8e28cbd0b13c" />
+<img width="787" height="637" alt="image" src="https://github.com/user-attachments/assets/21e22afb-2b98-431d-a389-66d7568ad887" />
 
 # Files installed in the distribution version
 * Executable files- [[elpusk-hid-d.exe]], [[coffee_service.exe]], [[lpu230_update]]
