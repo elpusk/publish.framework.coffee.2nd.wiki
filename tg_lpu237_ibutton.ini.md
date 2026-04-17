@@ -1,4 +1,4 @@
-이 파일은 [[tg_lpu237_ibutton.dll]](linux 에서는 libtg_lpu237_ibutton.so) 가 실행 될 때 필요한 설정 값을 저장하고. [[tg_lpu237_ibutton.dll]] 가 시작하면서 자동으로 로딩 된다.
+이 파일은 [[tg_lpu237_ibutton.dll]](linux 에서는 libtg_lpu237_ibutton.so) 가 시작하면서 자동으로 로딩 된다.
 
 Windows ini 파일 형식을 사용하고,
 
