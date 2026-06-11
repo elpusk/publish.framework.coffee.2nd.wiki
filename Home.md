@@ -57,6 +57,9 @@ coffee manager will only be built for Windows11 x86, x64, Debian 12 x64, and Ubu
   * [[tg_lpu237_dll.dll]] : A library to support reading msr in coffee manager. 
   * [[tg_lpu237_fw.dll]] : A library that supports the lpu237 bootloader using [[tg_rom.dll]].(from pkg v2.11)
   * [[tg_lpu237_ibutton.dll]] : A library to support reading i-button in coffee manager.  
+  * [[tg_lpu237_tools.dll]] : A library to support simple lpu237 device setting. 
+  * [[OposLpu230.dll]] : MSR Service Object of OPOS.
+  * [[OposLpu230Lock.dll]] : KeyLOck Service Object of OPOS.
 
 * %ProgramFiles%\\elpusk\\00000006\\coffee_manager\\dll\\x64 : 64 bits [dll](https://en.wikipedia.org/wiki/Dynamic-link_library) only
   * [[dev_lib.dll]] : For device io, this is used in [[elpusk-hid-d.exe]] and [[lpu230_update]]
