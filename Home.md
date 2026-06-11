@@ -10,7 +10,8 @@ coffee manager will only be built for Windows11 x86, x64, Debian 12 x64, and Ubu
 
 # Files installed in the distribution version
 * Executable files- [[elpusk-hid-d.exe]], [[coffee_service.exe]], [[lpu230_update]]
-* Library files - [[dev_lib.dll]], [[tg_lpu237_dll.dll]], [[tg_lpu237_ibutton.dll]],  [[tg_lpu237_fw.dll]], [[tg_rom.dll]].
+* Library files - [[dev_lib.dll]], [[tg_lpu237_dll.dll]], [[tg_lpu237_ibutton.dll]],  [[tg_lpu237_fw.dll]], [[tg_lpu237_tools.dll]], [[tg_rom.dll]].
+* OPOS Service Objects - [[OposLpu230.dll]], [[OposLpu230Lock.dll]].
 * Initialization files - [[elpusk-hid-d.json]], [[tg_lpu237_dll.ini]], [[tg_lpu237_ibutton.ini]], [[coffee_service.json]]
 * Certificate-related files - [[coffee_server.crt]], [[coffee_server.key]]
 
